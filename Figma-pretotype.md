@@ -1,1 +1,0 @@
-Link to figma pretotype of quiz flow: https://www.figma.com/file/0Nr2bTO0KbrSFKmGAjlowU/YouQuiz?node-id=0%3A1
